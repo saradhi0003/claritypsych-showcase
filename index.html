@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ClarityPsych Connect · public showcase</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="banner">Demo only, not for clinical use. All cases are fictional. Conversations and answers are canned; no AI service is called.</div>
+  <header class="top">
+    <div>
+      <h1>ClarityPsych Connect</h1>
+      <p class="muted">Psychiatric telehealth workflow prototype · public showcase</p>
+    </div>
+    <nav id="roles" class="tabs" aria-label="Role">
+      <button data-role="patient" class="active">Patient view</button>
+      <button data-role="clinician">Clinician view</button>
+      <button data-role="ops">Operations view</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="patient" class="role">
+      <div class="grid2">
+        <div class="panel">
+          <div class="row"><h2>Voice or text intake (demo)</h2><button id="next-turn" class="primary">Next message</button><button id="reset-intake">Restart</button></div>
+          <p class="muted">A scripted intake conversation with fictional answers.</p>
+          <div id="intake" class="chat"></div>
+          <div id="intake-summary" class="summary hidden"></div>
+        </div>
+        <div class="panel">
+          <h2>My progress <span class="muted">· Sample Patient A</span></h2>
+          <div id="progress"></div>
+          <h2 style="margin-top:18px">Appointments</h2>
+          <table id="patient-appts"></table>
+        </div>
+      </div>
+      <div class="panel">
+        <h2>Help chatbot (demo)</h2>
+        <p class="muted">Answers canned questions about appointments, billing and hours. Crisis phrases always show help resources.</p>
+        <div id="bot" class="chat"></div>
+        <form id="bot-form" class="row">
+          <input id="bot-q" type="text" placeholder="Can I change my appointment?" aria-label="Ask the chatbot" autocomplete="off" />
+          <button class="primary" type="submit">Send</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="clinician" class="role hidden">
+      <div class="panel">
+        <h2>Patient panel</h2>
+        <table id="panel"></table>
+      </div>
+      <div class="grid2">
+        <div class="panel">
+          <h2>Scribe draft (demo)</h2>
+          <p class="muted">A sample visit note draft for a clinician to review and edit. Nothing is saved.</p>
+          <textarea id="scribe" rows="9" aria-label="Sample note draft"></textarea>
+        </div>
+        <div class="panel">
+          <h2>Today's schedule</h2>
+          <table id="clin-appts"></table>
+        </div>
+      </div>
+    </section>
+
+    <section id="ops" class="role hidden">
+      <div class="cards" id="ops-stats"></div>
+      <div class="panel">
+        <h2>Routing queue</h2>
+        <table id="routing"></table>
+      </div>
+      <div class="panel">
+        <div class="row"><h2>Provider matching</h2>
+          <label>Focus area <select id="focus"></select></label>
+        </div>
+        <p class="muted">Illustrative ranking by focus-area match, open capacity and availability. Each suggestion shows its reasons.</p>
+        <table id="ranking"></table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="muted">ClarityPsych Connect public showcase · fictional cases · Demo only, not for clinical use · MIT License</footer>
+
+  <script src="data/sample-data.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
