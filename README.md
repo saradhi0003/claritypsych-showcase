@@ -8,7 +8,11 @@ Public-safe showcase of a psychiatric telehealth workflow prototype, using ficti
 
 **Live demo:** coming soon.
 
-<!-- walkthrough: pending real-app recording -->
+## Walkthrough
+
+[![Walkthrough poster](docs/demo/walkthrough-poster.png)](https://github.com/saradhi0003/claritypsych-showcase/blob/main/docs/demo/walkthrough.mp4)
+
+Recorded from the public demo (synthetic data). It shows fictional cases across the patient view with scripted intake, the help chatbot, the clinician view with a note draft, and the operations routing queue.
 
 ![ClarityPsych Connect one-page overview](docs/one-pager.png)
 
